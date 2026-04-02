@@ -1,0 +1,126 @@
+.right {
+  padding-left: 48px;
+  h2 {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 40px;
+  }
+  .price {
+    .real {
+      font-family: Roboto;
+      font-weight: 500;
+      font-size: 32px;
+      line-height: 48px;
+      letter-spacing: 3%;
+    }
+    .fake {
+      font-family: Roboto;
+      font-weight: 400;
+      font-size: 24px;
+      line-height: 32px;
+      letter-spacing: 3%;
+      text-decoration: line-through;
+      color: #a0a0a0;
+    }
+  }
+  .lorem {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 3%;
+    color: #6c6c6c;
+    /* width: 536px; */
+    max-width: 75%;
+  }
+  .buttons {
+    .button1 {
+      background-color: white;
+      width: 40%;
+      padding: 16px 74px;
+      border: 1px solid black;
+      border-radius: 6px;
+      font-family: Roboto;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 24px;
+      letter-spacing: 0%;
+      text-align: center;
+      margin-top: 32px;
+    }
+    .button2 {
+      width: 40%;
+      padding: 16px 87px;
+      border-radius: 6px;
+      background-color: black;
+      color: white;
+      font-family: Roboto;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 24px;
+      letter-spacing: 0%;
+      text-align: center;
+      margin-top: 32px;
+    }
+  }
+  .last {
+    .first {
+      .d-flex {
+        .mb-0 {
+          font-family: Roboto;
+          font-weight: 500;
+          font-size: 14px;
+          line-height: 24px;
+          letter-spacing: 0%;
+          color: #717171;
+        }
+        .span{
+            font-family: Roboto;
+            font-weight: 500;
+            font-size: 14px;
+            line-height: 24px;
+            letter-spacing: 0%;
+        }
+      }
+    }
+    .second {
+      .d-flex {
+        .mb-0 {
+          font-family: Roboto;
+          font-weight: 500;
+          font-size: 14px;
+          line-height: 24px;
+          letter-spacing: 0%;
+          color: #717171;
+        }
+        .span{
+            font-family: Roboto;
+            font-weight: 500;
+            font-size: 14px;
+            line-height: 24px;
+            letter-spacing: 0%;
+        }
+      }
+    }
+    .third {
+      .d-flex {
+        .mb-0 {
+          font-family: Roboto;
+          font-weight: 500;
+          font-size: 14px;
+          line-height: 24px;
+          letter-spacing: 0%;
+          color: #717171;
+        }
+        .span{
+            font-family: Roboto;
+            font-weight: 500;
+            font-size: 14px;
+            line-height: 24px;
+            letter-spacing: 0%;
+        }
+      }
+    }
+  }
+}
